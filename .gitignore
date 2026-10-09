@@ -1,0 +1,29 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Dependency directories, if applicable
+node_modules/
+vendor/
+
+# Runtime files
+/storage/cache/
+/storage/logs/

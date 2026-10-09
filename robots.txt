@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /storage/
+Sitemap: https://chinanewswire.com/sitemap.xml
