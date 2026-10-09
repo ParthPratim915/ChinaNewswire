@@ -39,11 +39,11 @@ Visit `http://localhost:8000/`.
 
 ## Contact configuration
 
-- Website email: `hello@chinanewswire.com`
-- Admin/business email: `ca.spsingh@gmail.com`
-- WhatsApp: `+91 98705 27870` (`https://wa.me/919870527870`)
+- Website email: `xyz@chinanewswire.com`
+- Admin/business email: `xyz@gmail.com`
+- WhatsApp: `+91 98XX5 XX87X` (`https://wa.me/9198XX5XX87X`)
 
-With JavaScript enabled, press-release and contact forms open a WhatsApp chat to `+91 98705 27870` with the form details prefilled; the visitor must still press Send in WhatsApp. If JavaScript is disabled, the legacy server fallback writes to `storage/submissions.csv` and does not send email automatically. Before production, add CSRF protection, spam prevention/rate limiting, and verify the fallback storage permissions.
+With JavaScript enabled, press-release and contact forms open a WhatsApp chat to `+91 98XX5 XX87X` with the form details prefilled; the visitor must still press Send in WhatsApp. If JavaScript is disabled, the legacy server fallback writes to `storage/submissions.csv` and does not send email automatically. Before production, add CSRF protection, spam prevention/rate limiting, and verify the fallback storage permissions.
 
 ## Pricing notes
 
